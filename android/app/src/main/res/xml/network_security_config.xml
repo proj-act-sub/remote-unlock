@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Raw TCP sockets (used for the Noise tunnel) are NOT subject to this config —
+    it only controls WebView/HttpsURLConnection/OkHttp traffic.
+    We still declare it explicitly so the manifest reference resolves and to
+    lock down any future HTTP usage by default.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

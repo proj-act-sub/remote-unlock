@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        FIX: Parent was Theme.AppCompat.DayNight.NoActionBar.
+        AppCompat themes set android:windowBackground to a solid colour.  When
+        enableEdgeToEdge() is called that background is drawn OVER the Compose
+        surface on certain API levels, producing a completely blank window.
+        android:Theme.Material.Light.NoActionBar is the correct base for a pure
+        Compose + Material3 + edge-to-edge app — it carries no conflicting
+        window background and has no ActionBar.
+    -->
+    <style name="Theme.RemoteUnlock" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
